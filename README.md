@@ -322,11 +322,13 @@ mukul = {
       <b>✂️ ClipBait</b><br/>
       <sub>AI-powered smart clipboard</sub>
     </td>
+  </tr>
+  <tr>
     <td width="33%" align="center" valign="top">
       <a href="https://youtu.be/HiNK79Ijav8"><img src="https://img.youtube.com/vi/HiNK79Ijav8/mqdefault.jpg" width="100%" alt="Project Astraeus demo video"/></a><br/>
       <b>🚀 Project Astraeus</b><br/>
       <sub>AI mission control with digital-twin simulation</sub>
-    </td>
+     </td>
   </tr>
 </table>
 
