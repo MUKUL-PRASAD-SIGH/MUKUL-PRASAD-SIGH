@@ -257,6 +257,11 @@ mukul = {
 <table>
   <tr>
     <td width="33%" align="center" valign="top">
+      <a href="https://youtu.be/tWpFnR2c6zM"><img src="https://img.youtube.com/vi/tWpFnR2c6zM/mqdefault.jpg" width="100%" alt="Kineon demo video"/></a><br/>
+      <b>🩺 Kineon · TremorTrack+</b><br/>
+      <sub>Parkinson's Tremor Monitoring — Smartwatch Sensing + XGBoost + Signal Processing</sub>
+    </td>
+    <td width="33%" align="center" valign="top">
       <a href="https://youtu.be/eUf58W-rJoE"><img src="https://img.youtube.com/vi/eUf58W-rJoE/mqdefault.jpg" width="100%" alt="NeuroSOC demo video"/></a><br/>
       <b>🧠 NeuroSOC</b><br/>
       <sub>Neuromorphic AI SOC — SNN + LNN + XGBoost threat detection</sub>
