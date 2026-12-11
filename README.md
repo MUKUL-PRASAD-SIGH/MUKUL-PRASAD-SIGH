@@ -271,11 +271,6 @@ mukul = {
       <b>🔥 Jvalyx</b><br/>
       <sub>SIH 2026 · satellite thermal-event & industrial fire intelligence</sub>
     </td>
-    <td width="33%" align="center" valign="top">
-      <a href="https://youtu.be/HiNK79Ijav8"><img src="https://img.youtube.com/vi/HiNK79Ijav8/mqdefault.jpg" width="100%" alt="Project Astraeus demo video"/></a><br/>
-      <b>🚀 Project Astraeus</b><br/>
-      <sub>AI mission control with digital-twin simulation</sub>
-    </td>
   </tr>
   <tr>
     <td width="33%" align="center" valign="top">
@@ -326,6 +321,11 @@ mukul = {
       <a href="https://youtu.be/AgLqEC7HuPs"><img src="https://img.youtube.com/vi/AgLqEC7HuPs/mqdefault.jpg" width="100%" alt="ClipBait demo video"/></a><br/>
       <b>✂️ ClipBait</b><br/>
       <sub>AI-powered smart clipboard</sub>
+    </td>
+    <td width="33%" align="center" valign="top">
+      <a href="https://youtu.be/HiNK79Ijav8"><img src="https://img.youtube.com/vi/HiNK79Ijav8/mqdefault.jpg" width="100%" alt="Project Astraeus demo video"/></a><br/>
+      <b>🚀 Project Astraeus</b><br/>
+      <sub>AI mission control with digital-twin simulation</sub>
     </td>
   </tr>
 </table>
