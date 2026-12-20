@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">MUKUL PRASAD's GitHub Stats, Rank: A</title>
-        <desc id="descId">Total Stars Earned: 411, Total Commits  (last year) : 2782, Total PRs: 106, Total Issues: 1, Contributed to (last year): 23</desc>
+        <desc id="descId">Total Stars Earned: 411, Total Commits  (last year) : 2783, Total PRs: 106, Total Issues: 1, Contributed to (last year): 23</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 46.90892307572967;
+        stroke-dashoffset: 46.90887125418556;
       }
     }
   
